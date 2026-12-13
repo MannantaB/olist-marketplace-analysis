@@ -1,0 +1,1 @@
+Unduh data mentah dari Kaggle (lihat README).
